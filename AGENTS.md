@@ -1,5 +1,7 @@
 # proteinsmc
 
+**Maintenance mode (user decision, 2026-12-01).** Bug fixes and dependency updates only; propose new features or samplers to the user before starting them.
+
 ## Project Goals
 
 The primary goals for this repository are:
